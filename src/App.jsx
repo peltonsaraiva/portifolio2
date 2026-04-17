@@ -183,7 +183,7 @@ function App() {
               title="Projeto a ser desenvolvido"
               description="Ainda será desenvolvido um projeto com animações suaves."
               techStack={["HTML", "CSS", "JS"]}
-              githubUrl="https://github.com/peltonsaraiva/portifolio"
+              githubUrl="https://github.com/peltonsaraiva/portifolio2"
             />
             {/* Adicione mais ProjectCard aqui conforme necessário */}
           </div>
@@ -197,7 +197,7 @@ function App() {
               <h3><i className="fas fa-paper-plane"></i> Fale comigo</h3>
               <p>Estou sempre aberto a novos desafios, colaborações ou apenas um bate-papo sobre tecnologia. Me chame no WhatsApp ou explore meu código no GitHub.</p>
               <div className="contact-links">
-                <a href="https://github.com/peltonsaraiva/portifolio" target="_blank" className="contact-card" rel="noopener noreferrer">
+                <a href="https://github.com/peltonsaraiva/portifolio2" target="_blank" className="contact-card" rel="noopener noreferrer">
                   <i className="fab fa-github"></i> GitHub
                 </a>
                 <a href="https://wa.me/558688032111" target="_blank" className="contact-card" rel="noopener noreferrer">
